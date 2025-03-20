@@ -1,8 +1,0 @@
-## TEAM INFO :
-|SL.No.|Name|Roll No.|USN|EMAIL-ID|Phone No.|
-|------|----|--------|---|--------|---------|
-|1.|Humera|612|01FE24BCI114|01FE24BCI114@kletech.ac.in|8762376780|
-|2.|Ayaan|625|01FE24BCS276|01FE24BCS276@kletech.ac.in|8861016450|
-|3.|Anirudh|629|01FE24BCS280|01FE24BCS280@kletech.ac.in|8197946863|
-|4.|Suhas|614|01FE24BCS257|01FE24BCS257@kletech.ac.in|7259385577|
-|5.|Vasavi|627|01FE24BCS278|01FE24BCS278@kletech.ac.in|7483604034|
